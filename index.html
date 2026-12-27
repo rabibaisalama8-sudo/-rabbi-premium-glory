@@ -1,1 +1,130 @@
-index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rabbi Premium Glory</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:#080611;
+color:white;
+font-family:Arial,sans-serif;
+}
+header{
+text-align:center;
+padding:30px 15px;
+background:linear-gradient(135deg,#3c0875,#10051c);
+border-bottom:2px solid #bd65ff;
+}
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#e9c5ff;
+}
+header p{color:#d2aaff}
+.container{
+max-width:480px;
+margin:auto;
+padding:18px;
+}
+.card{
+background:#191329;
+padding:20px;
+border:1px solid #7436a5;
+border-radius:16px;
+margin-bottom:18px;
+}
+h2{color:#d8a5ff}
+input{
+width:100%;
+padding:14px;
+border:1px solid #9747ff;
+border-radius:9px;
+background:#0c0915;
+color:white;
+font-size:16px;
+}
+button{
+width:100%;
+padding:14px;
+margin-top:12px;
+border:0;
+border-radius:9px;
+background:linear-gradient(90deg,#7415d4,#bb42ff);
+color:white;
+font-weight:bold;
+font-size:16px;
+}
+.feature{
+background:#251a39;
+padding:14px;
+margin:10px 0;
+border-radius:9px;
+}
+footer{
+text-align:center;
+color:#a995b9;
+padding:25px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">👑 RABBI</div>
+<h1>PREMIUM GLORY</h1>
+<p>FREE FIRE GAMING PORTAL</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>🔥 Welcome</h2>
+<p>Welcome to Rabbi Premium Glory Bot FF.</p>
+<div class="feature">👑 Premium Dashboard</div>
+<div class="feature">🎮 Free Fire Gaming</div>
+<div class="feature">⚡ Gaming Updates</div>
+</div>
+
+<div class="card">
+<h2>🔎 Player UID</h2>
+<input id="uid" placeholder="Enter Player UID">
+<button onclick="checkUID()">CHECK UID</button>
+<p id="result"></p>
+</div>
+
+<div class="card">
+<h2>💎 Premium Features</h2>
+<div class="feature">⭐ Premium Interface</div>
+<div class="feature">🎯 Player UID Input</div>
+<div class="feature">🛡️ Account Safety</div>
+<div class="feature">🔥 Free Dashboard</div>
+</div>
+
+</div>
+
+<footer>
+© 2026 Rabbi Premium Glory
+<br>All Rights Reserved
+</footer>
+
+<script>
+function checkUID(){
+let uid=document.getElementById("uid").value.trim();
+let result=document.getElementById("result");
+
+if(!/^\d+$/.test(uid)){
+result.innerText="Please enter a valid numeric UID.";
+return;
+}
+
+result.innerText="UID received: "+uid+
+". Player data is not connected yet.";
+}
+</script>
+
+</body>
+</html>
